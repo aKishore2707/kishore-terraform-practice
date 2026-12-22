@@ -1,0 +1,7 @@
+vpc_name = "kishore-vpc-test"
+vpc_cidr = "10.0.0.0/16"
+vpc_internet_gateway_name = "kishore-igw"
+aws_instance_type = "t2.medium"
+ami_id = "ami-013b861a9a786347f"
+kishore_public_subnet = "10.0.1.0/24"
+kishore_private_subnet = "10.0.2.0/24"
